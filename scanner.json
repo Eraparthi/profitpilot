@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T17:54:30.586350+00:00",
+  "generated_at": "2026-12-28T21:39:57.670038+00:00",
   "data_note": "Unofficial Yahoo Finance daily data. Not live or pre-market data.",
   "stocks_scanned": 35,
-  "stocks_found": 33,
-  "stocks_failed": 2,
+  "stocks_found": 34,
+  "stocks_failed": 1,
   "results": [
     {
       "symbol": "HAL",
@@ -14,7 +14,7 @@
       "volume_ratio": 0.53,
       "rsi": 68.6,
       "ema20": 5466.95,
-      "ema50": 5211.19,
+      "ema50": 5211.01,
       "score": 49.3,
       "signal": "Low priority"
     },
@@ -27,7 +27,7 @@
       "volume_ratio": 0.47,
       "rsi": 63.0,
       "ema20": 394.69,
-      "ema50": 372.04,
+      "ema50": 372.06,
       "score": 45.7,
       "signal": "Low priority"
     },
@@ -40,7 +40,7 @@
       "volume_ratio": 0.94,
       "rsi": 59.4,
       "ema20": 441.35,
-      "ema50": 432.6,
+      "ema50": 432.67,
       "score": 42.8,
       "signal": "Low priority"
     },
@@ -66,7 +66,7 @@
       "volume_ratio": 0.93,
       "rsi": 58.9,
       "ema20": 1501.09,
-      "ema50": 1453.51,
+      "ema50": 1453.62,
       "score": 33.1,
       "signal": "Low priority"
     },
@@ -79,7 +79,7 @@
       "volume_ratio": 0.31,
       "rsi": 53.0,
       "ema20": 4743.09,
-      "ema50": 4716.25,
+      "ema50": 4715.93,
       "score": 31.6,
       "signal": "Low priority"
     },
@@ -92,7 +92,7 @@
       "volume_ratio": 0.58,
       "rsi": 54.7,
       "ema20": 4204.94,
-      "ema50": 4099.73,
+      "ema50": 4099.61,
       "score": 27.1,
       "signal": "Low priority"
     },
@@ -105,7 +105,7 @@
       "volume_ratio": 0.49,
       "rsi": 53.8,
       "ema20": 265.97,
-      "ema50": 263.6,
+      "ema50": 263.57,
       "score": 25.9,
       "signal": "Low priority"
     },
@@ -118,7 +118,7 @@
       "volume_ratio": 0.56,
       "rsi": 56.4,
       "ema20": 858.09,
-      "ema50": 819.26,
+      "ema50": 819.3,
       "score": 25,
       "signal": "Low priority"
     },
@@ -131,7 +131,7 @@
       "volume_ratio": 0.87,
       "rsi": 53.4,
       "ema20": 3440.6,
-      "ema50": 3325.42,
+      "ema50": 3325.59,
       "score": 25,
       "signal": "Low priority"
     },
@@ -144,7 +144,7 @@
       "volume_ratio": 1.5,
       "rsi": 48.4,
       "ema20": 417.16,
-      "ema50": 407.32,
+      "ema50": 407.31,
       "score": 7.9,
       "signal": "Low priority"
     },
@@ -157,7 +157,7 @@
       "volume_ratio": 0.6,
       "rsi": 48.4,
       "ema20": 1102.43,
-      "ema50": 1077.49,
+      "ema50": 1077.5,
       "score": 1.7,
       "signal": "Low priority"
     },
@@ -170,7 +170,7 @@
       "volume_ratio": 0.52,
       "rsi": 49.7,
       "ema20": 919.7,
-      "ema50": 925.69,
+      "ema50": 925.6,
       "score": 1.6,
       "signal": "Low priority"
     },
@@ -183,7 +183,7 @@
       "volume_ratio": 0.67,
       "rsi": 52.8,
       "ema20": 1631.53,
-      "ema50": 1569.09,
+      "ema50": 1569.19,
       "score": 1.2,
       "signal": "Low priority"
     },
@@ -194,9 +194,9 @@
       "return_5d_pct": 0.48,
       "return_20d_pct": -2.84,
       "volume_ratio": 0.58,
-      "rsi": 41.2,
+      "rsi": 41.3,
       "ema20": 219.31,
-      "ema50": 221.16,
+      "ema50": 221.13,
       "score": 1.0,
       "signal": "Low priority"
     },
@@ -209,7 +209,7 @@
       "volume_ratio": 1.05,
       "rsi": 35.0,
       "ema20": 2021.49,
-      "ema50": 2007.74,
+      "ema50": 2007.5,
       "score": 0.6,
       "signal": "Low priority"
     },
@@ -222,7 +222,7 @@
       "volume_ratio": 0.52,
       "rsi": 48.6,
       "ema20": 1315.36,
-      "ema50": 1304.89,
+      "ema50": 1304.9,
       "score": 0.5,
       "signal": "Low priority"
     },
@@ -235,7 +235,7 @@
       "volume_ratio": 0.56,
       "rsi": 30.0,
       "ema20": 1277.23,
-      "ema50": 1285.34,
+      "ema50": 1285.25,
       "score": 0,
       "signal": "Low priority"
     },
@@ -248,7 +248,7 @@
       "volume_ratio": 0.7,
       "rsi": 49.0,
       "ema20": 1407.44,
-      "ema50": 1364.07,
+      "ema50": 1363.88,
       "score": 0,
       "signal": "Low priority"
     },
@@ -261,7 +261,7 @@
       "volume_ratio": 0.58,
       "rsi": 51.8,
       "ema20": 512.43,
-      "ema50": 490.57,
+      "ema50": 490.5,
       "score": 0.0,
       "signal": "Low priority"
     },
@@ -274,7 +274,7 @@
       "volume_ratio": 0.53,
       "rsi": 38.6,
       "ema20": 1140.36,
-      "ema50": 1131.01,
+      "ema50": 1130.87,
       "score": 0,
       "signal": "Low priority"
     },
@@ -287,7 +287,7 @@
       "volume_ratio": 0.55,
       "rsi": 44.2,
       "ema20": 2543.26,
-      "ema50": 2481.61,
+      "ema50": 2481.54,
       "score": 0,
       "signal": "Low priority"
     },
@@ -313,7 +313,7 @@
       "volume_ratio": 0.42,
       "rsi": 42.6,
       "ema20": 1451.77,
-      "ema50": 1412.48,
+      "ema50": 1412.4,
       "score": 0,
       "signal": "Low priority"
     },
@@ -326,7 +326,7 @@
       "volume_ratio": 0.8,
       "rsi": 42.1,
       "ema20": 930.35,
-      "ema50": 898.68,
+      "ema50": 898.59,
       "score": 0,
       "signal": "Low priority"
     },
@@ -339,7 +339,7 @@
       "volume_ratio": 0.69,
       "rsi": 45.2,
       "ema20": 13479.26,
-      "ema50": 13128.26,
+      "ema50": 13129.26,
       "score": 0,
       "signal": "Low priority"
     },
@@ -365,7 +365,7 @@
       "volume_ratio": 0.46,
       "rsi": 50.0,
       "ema20": 3224.68,
-      "ema50": 3149.22,
+      "ema50": 3149.31,
       "score": 0,
       "signal": "Low priority"
     },
@@ -391,7 +391,7 @@
       "volume_ratio": 0.84,
       "rsi": 34.2,
       "ema20": 1851.82,
-      "ema50": 1846.41,
+      "ema50": 1846.16,
       "score": 0,
       "signal": "Low priority"
     },
@@ -404,7 +404,7 @@
       "volume_ratio": 0.51,
       "rsi": 42.2,
       "ema20": 387.66,
-      "ema50": 391.92,
+      "ema50": 391.94,
       "score": 0,
       "signal": "Low priority"
     },
@@ -417,7 +417,20 @@
       "volume_ratio": 0.4,
       "rsi": 48.6,
       "ema20": 788.42,
-      "ema50": 758.4,
+      "ema50": 758.38,
+      "score": 0,
+      "signal": "Low priority"
+    },
+    {
+      "symbol": "PERSISTENT",
+      "price": 6035.0,
+      "daily_change_pct": -3.13,
+      "return_5d_pct": -2.58,
+      "return_20d_pct": -2.66,
+      "volume_ratio": 0.68,
+      "rsi": 42.6,
+      "ema20": 6248.72,
+      "ema50": 6080.01,
       "score": 0,
       "signal": "Low priority"
     },
@@ -430,7 +443,7 @@
       "volume_ratio": 0.68,
       "rsi": 32.9,
       "ema20": 7397.71,
-      "ema50": 7664.11,
+      "ema50": 7664.76,
       "score": 0,
       "signal": "Low priority"
     }
@@ -438,10 +451,6 @@
   "failed": [
     {
       "symbol": "TATAMOTORS",
-      "reason": "No valid analysis produced"
-    },
-    {
-      "symbol": "PERSISTENT",
       "reason": "No valid analysis produced"
     }
   ]
